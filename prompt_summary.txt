@@ -1,0 +1,15 @@
+Below is a complete Q&A study guide for "{unit}" from the subject "{subject}". Write only the sections below in Markdown, using only information in the guide. Leave out a section if it does not apply (for example, the Formula Sheet when the guide has no formulas).
+
+# Key Takeaways
+8 to 12 bullets, one per major topic, with key terms in bold.
+
+# Formula Sheet
+Every important formula of the guide, grouped by topic, each with a bold caption line above it, written in LaTeX ($$...$$) with every ratio as \frac{numerator}{denominator}.
+
+# Quick Revision Summary
+A pipe table with columns Topic | Key point, one row per major topic, packing in the most exam-relevant facts (types, differences, numbers, ordering). Where the guide compares several algorithms, methods or models, add a second table with columns that compare them side by side.
+
+# Key Terms
+A pipe table with columns Term | One-line definition.
+
+No introduction, no closing remarks, nothing else.

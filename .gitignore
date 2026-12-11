@@ -1,0 +1,12 @@
+# Never upload documents
+*.pdf
+*.docx
+raw/
+explained/
+_work/
+
+# Secrets and local files
+.env
+agent.log
+.venv/
+__pycache__/

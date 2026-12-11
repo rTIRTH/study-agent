@@ -1,0 +1,5 @@
+google-genai
+pymupdf
+matplotlib
+numpy
+python-dotenv
